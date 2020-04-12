@@ -1,6 +1,6 @@
-Welcome to the Calendar-Proyect- wiki!
+# Welcome to the Calendar-Proyect- wiki!
 
-**TODO**
+## **TODO**
  
 1. Definir los estadares de código a usar
 2. Crear los wireframes -Interfase 
