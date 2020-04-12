@@ -2,11 +2,11 @@ Welcome to the Calendar-Proyect- wiki!
 
 **TODO**
  
--Definir los estadares de código a usar
--Crear los wireframes -Interfase 
--Definir los requerimientos
--Crear la arquitectura 
--Definir el diseño de la db
--Crear los casos de uso. 
-* -Login 
-* -logout
+1. Definir los estadares de código a usar
+2. Crear los wireframes -Interfase 
+3. Definir los requerimientos
+4. Crear la arquitectura 
+5. Definir el diseño de la db
+6. Crear los casos de uso. 
+7. Login 
+8. Logout
